@@ -13,10 +13,6 @@ function Home() {
   const [specializations, setSpecializations] = useState([]); // Fixed: Defined missing state
   const [activeTab, setActiveTab] = useState("all"); 
   const [loading, setLoading] = useState(true);
-  
-  // Fee Estimator Widget State
-  const [program, setProgram] = useState("spoken");
-  const [timing, setTiming] = useState("weekend");
 
   useEffect(() => {
     // Fetch both endpoints simultaneously
