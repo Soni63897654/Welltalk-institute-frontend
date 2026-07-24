@@ -19,6 +19,12 @@ import ProfilePage from "./pages/ProfilePage";
 // Route Guards (Security Middleware)
 import ProtectedRoute from "./components/ProtectedRoute";
 
+import GalleryPage from "./pages/GalleryPage";
+import SuccessStoriesPage from "./pages/SuccessStoriesPage";
+import TrainersPage from "./pages/TrainersPage";
+import DemoClassPage from "./pages/DemoClassPage";
+import VideoGalleryPage from "./pages/VideoGalleryPage";
+
 function App() {
   return (
     <Routes>
@@ -38,7 +44,11 @@ function App() {
         {/* 🆕 Registered Public Pages Route */}
         <Route path="/about" element={<AboutUsPage />} />
         <Route path="/contact" element={<ContactUsPage />} />
-
+        <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/success-stories" element={<SuccessStoriesPage />} />
+        <Route path="/trainers" element={<TrainersPage />} />
+        <Route path="/demo-class" element={<DemoClassPage />} />
+        <Route path="/video-gallery" element={<VideoGalleryPage />} />
         {/* 🔒 Secured User Profile Route */}
         <Route
           path="/profile"

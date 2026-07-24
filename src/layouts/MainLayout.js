@@ -11,11 +11,11 @@ function MainLayout() {
       {/* 1. Global Navigation Header sits at the very top */}
       <Header />
       
-      {/* 2. Responsive Bootstrap wrapper container for child routes */}
-      {/* 'flex-grow-1' se beech ka content bacha hua poora space le lega */}
-      <div className="container mt-3 flex-grow-1">
+      {/* 2. Full-width wrapper for child routes */}
+      {/* CHANGED: Removed 'container' and 'mt-3' so the Home slider can stretch 100vw edge-to-edge */}
+      <main className="flex-grow-1 w-100">
         <Outlet />
-      </div>
+      </main>
 
       {/* 3. Global Unified Footer sits at the very bottom */}
       <Footer />

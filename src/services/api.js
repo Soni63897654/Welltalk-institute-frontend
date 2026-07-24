@@ -31,6 +31,17 @@ export const registerAPI = async (userData) => {
   return response.data;
 };
 
+export const getSpecializationsAPI = async (page = 1, search = "") => {
+  const response = await apiClient.get("/specializations", {
+    params: {
+      page,
+      search,
+    },
+  });
+
+  return response.data;
+};
+
 // Get User Profile Call
 export const getProfileAPI = async () => {
   const response = await apiClient.get("/profile");

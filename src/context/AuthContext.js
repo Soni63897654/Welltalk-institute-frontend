@@ -1,4 +1,10 @@
-import React, { createContext, useContext, useState, useEffect } from "react";
+import React, {
+  createContext,
+  useContext,
+  useState,
+  useEffect,
+  useCallback,
+} from "react";
 import { getProfileAPI } from "../services/api";
 
 const AuthContext = createContext();
@@ -14,10 +20,21 @@ export function AuthProvider({ children }) {
 
   const [loading, setLoading] = useState(true);
 
-  const getProfile = async () => {
+  const logout = useCallback(() => {
+    localStorage.removeItem("token");
+    localStorage.removeItem("user");
+
+    setUser(null);
+    setToken(null);
+    setLoading(false);
+  }, []);
+
+  const getProfile = useCallback(async () => {
     try {
       const res = await getProfileAPI();
+
       setUser(res.data);
+
       localStorage.setItem(
         "user",
         JSON.stringify(res.data)
@@ -28,10 +45,12 @@ export function AuthProvider({ children }) {
     } finally {
       setLoading(false);
     }
-  };
+  }, [logout]);
 
   const login = async (authToken) => {
     try {
+      setLoading(true);
+
       localStorage.setItem("token", authToken);
       setToken(authToken);
 
@@ -49,14 +68,6 @@ export function AuthProvider({ children }) {
     } finally {
       setLoading(false);
     }
-  };
-
-  const logout = () => {
-    localStorage.removeItem("token");
-    localStorage.removeItem("user");
-
-    setUser(null);
-    setToken(null);
   };
 
   useEffect(() => {

@@ -1,0 +1,481 @@
+/* ==========================================================================
+   💥 WELlTALK SUPREME MODERN DESIGN SYSTEM & GLOBAL ACCENTS
+   ========================================================================== */
+:root {
+  /* Brand Synchronized Luxury Palette */
+  --brand-crimson: #c92127;      
+  --brand-deep: #a61217;         
+  --text-dark: #0f172a;       
+  --text-muted: #64748b;     
+  --pure-white: #ffffff;
+  --bg-slate: #f8fafc;
+  
+  /* Micro-Motion Engineering */
+  --elastic-curve: cubic-bezier(0.25, 1, 0.5, 1);
+  --transition-smooth: all 0.4s var(--elastic-curve);
+  --transition-fast: all 0.25s var(--elastic-curve);
+}
+
+/* Base Wrapper Reset Spacing */
+.home-wrapper {
+  color: var(--text-dark);
+  background-color: var(--pure-white);
+  padding-top: 85px !important; /* Perfect Fixed Header Buffer Zone */
+  overflow-x: hidden;
+  font-family: system-ui, -apple-system, sans-serif !important;
+}
+
+/* ==========================================================================
+   1. CINEMATIC KEN BURNS HERO SLIDER (MODERN & MINIMAL LUXURY)
+   ========================================================================== */
+.hero-slider-section {
+  width: 100vw; 
+  margin-left: calc(50% - 50vw); 
+  margin-right: calc(50% - 50vw);
+}
+
+.image-slider-container {
+  height: 440px !important; 
+  background-color: #000000;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.03) !important;
+}
+
+
+.slider-image-render {
+  object-fit: cover !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-position: center !important;
+  transform: scale(1.02); 
+  transition: transform 6s var(--elastic-curve) !important;
+}
+
+
+.carousel-item.active .slider-image-render {
+  transform: scale(1.07); 
+}
+
+
+.clean-indicators {
+  z-index: 35 !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.clean-indicators button {
+  width: 8px !important;
+  height: 8px !important;
+  border-radius: 50% !important;
+  background-color: rgba(255, 255, 255, 0.35) !important;
+  border: none !important;
+  margin: 0 6px !important;
+  transition: all 0.3s ease !important;
+}
+
+.clean-indicators button.active {
+  background-color: var(--brand-crimson) !important;
+  width: 24px !important; 
+  border-radius: 20px !important;
+  transform: scale(1) !important;
+}
+
+.image-slider-container .carousel-control-prev,
+.image-slider-container .carousel-control-next {
+  opacity: 0 !important;
+  transition: var(--transition-fast) !important;
+  width: 7% !important;
+  z-index: 40;
+}
+
+.image-slider-container:hover .carousel-control-prev,
+.image-slider-container:hover .carousel-control-next {
+  opacity: 1 !important;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(15, 23, 42, 0.15) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  padding: 24px !important;
+  border-radius: 50% !important;
+  transition: var(--transition-fast) !important;
+}
+
+.image-slider-container .carousel-control-prev:hover .carousel-control-prev-icon,
+.image-slider-container .carousel-control-next:hover .carousel-control-next-icon {
+  background-color: var(--brand-crimson) !important;
+  border-color: var(--brand-crimson) !important;
+  transform: scale(1.05);
+}
+
+/* Ultra-Smooth Crossfade Engine */
+.carousel-fade .carousel-item {
+  opacity: 0;
+  transition-duration: 0.8s;
+  transition-property: opacity;
+}
+.carousel-fade .carousel-item.active {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   2. CORE SPECIALIZATION MODULES (THE UNIQUE WELLTALK PILLARS)
+   ========================================================================== */
+.module-pillar-card {
+  position: relative !important;
+  border: none !important;
+  border-radius: 16px !important; 
+  background: #ffffff !important;
+  padding: 45px 32px !important;
+  overflow: hidden !important;
+
+  box-shadow: 0 10px 35px rgba(15, 23, 42, 0.03) !important;
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.4s ease !important;
+}
+
+
+.module-pillar-card::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 0; /* शुरू में छिपी रहेगी */
+  height: 4px !important;
+  background: linear-gradient(90deg, #b01a1f, #c92127) !important;
+  transition: width 0.35s cubic-bezier(0.25, 1, 0.5, 1) !important;
+}
+
+
+.module-pillar-card:hover::before {
+  width: 100% !important;
+}
+
+
+.module-pillar-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 25px 50px rgba(15, 23, 42, 0.07) !important;
+}
+
+
+.card-image-wrap {
+  width: 100% !important;
+  height: 180px !important; 
+  background-color: #f1f5f9 !important;
+  overflow: hidden !important; 
+  position: relative !important;
+}
+
+
+.pillar-card-img {
+  width: 100% !important;
+  height: 100% !important; 
+  object-fit: cover !important; 
+  object-position: center !important; 
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1) !important;
+}
+
+.text-tracking {
+  letter-spacing: 1.5px !important;
+}
+
+/* ==========================================================================
+   3. ACTIVE LEARNING BATCHES GRID (PREMIUM FILTER SYSTEM)
+   ========================================================================== */
+.filter-pill-container {
+  border-radius: 30px !important; /* Pill Container Row */
+  border: 1px solid #e2e8f0 !important;
+  padding: 6px !important;
+  background-color: #f8fafc !important;
+}
+
+.filter-category-btn {
+  border-radius: 30px !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  padding: 8px 24px !important;
+  letter-spacing: 0.3px !important;
+  transition: var(--transition-fast) !important;
+}
+
+.brand-spinner {
+  color: var(--brand-crimson) !important;
+}
+
+/* Elegant Course Grid Cards */
+.course-profile-card {
+  border: 1px solid #f1f5f9 !important;
+  border-radius: 16px !important;
+  background-color: var(--pure-white) !important;
+  overflow: hidden;
+  transition: var(--transition-smooth) !important;
+}
+
+.course-profile-card:hover {
+  transform: translateY(-5px) !important;
+  box-shadow: 0 25px 50px rgba(15, 23, 42, 0.06) !important;
+  border-color: #e2e8f0 !important;
+}
+
+.course-image {
+  height: 200px !important; 
+  object-fit: cover !important; 
+  border-radius: 10px !important;
+}
+
+.course-category-tag {
+  color: var(--brand-crimson) !important;
+  letter-spacing: 1px !important;
+  font-size: 0.72rem !important;
+}
+
+.course-price-color {
+  color: var(--text-dark) !important;
+  font-weight: 850 !important;
+}
+
+.btn-brand-cta-sm {
+  background: var(--brand-crimson) !important;
+  color: var(--pure-white) !important;
+  border-radius: 8px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  padding: 10px 22px !important;
+  box-shadow: 0 4px 12px rgba(201, 33, 39, 0.15) !important;
+  transition: var(--transition-fast) !important;
+  border: none !important;
+}
+
+.btn-brand-cta-sm:hover {
+  background: var(--brand-deep) !important;
+  box-shadow: 0 6px 16px rgba(201, 33, 39, 0.25) !important;
+  transform: translateY(-0.5px);
+}
+
+.brand-link-color {
+  color: var(--brand-crimson) !important;
+  font-weight: 700 !important;
+  transition: var(--transition-fast);
+}
+
+.brand-link-color:hover {
+  color: var(--brand-deep) !important;
+  letter-spacing: 0.5px;
+}
+
+.text-truncate-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   4. VIDEO STAGES & CLASSROOM REELS PREVIEWS
+   ========================================================================== */
+.video-preview-card {
+  border-radius: 12px !important;
+  background-color: var(--pure-white) !important;
+  border: 1px solid #f1f5f9 !important;
+}
+
+.video-thumb-img {
+  height: 230px !important; 
+  object-fit: cover !important;
+  transition: transform 0.5s var(--elastic-curve) !important;
+}
+
+.video-preview-card:hover .video-thumb-img {
+  transform: scale(1.04);
+}
+
+/* Neon Dynamic Play Target */
+.video-play-button {
+  width: 58px !important; 
+  height: 58px !important; 
+  color: var(--brand-crimson) !important;
+  background: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(4px) !important;
+  border: none !important;
+  transition: var(--transition-fast) !important;
+}
+
+.video-preview-card:hover .video-play-button {
+  background: var(--brand-crimson) !important;
+  color: var(--pure-white) !important;
+  transform: translate(-50%, -50%) scale(1.1) !important;
+  box-shadow: 0 0 20px rgba(201, 33, 39, 0.4) !important;
+}
+
+.video-card-footer {
+  border-radius: 0 0 12px 12px !important;
+  padding: 20px !important;
+}
+
+/* ==========================================================================
+   5. UPCOMING EVENTS & OFFLINE BOOTCAMPS TRIP
+   ========================================================================== */
+.upcoming-events-section {
+  background-color: #fafbfc !important;
+  border-top: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.event-horizontal-card {
+  border-radius: 14px !important;
+  border: 1px solid #f1f5f9 !important;
+  overflow: hidden;
+}
+
+.event-side-img {
+  object-fit: cover !important; 
+  height: 100% !important;
+  min-height: 220px;
+}
+
+.event-type-badge {
+  border-radius: 20px !important; 
+  background-color: rgba(201, 33, 39, 0.06) !important;
+  color: var(--brand-crimson) !important;
+  font-weight: 700 !important;
+  font-size: 0.72rem !important;
+}
+
+/* ==========================================================================
+   6. METRICS, INTERACTIVE PROCESS STEPS & REVIEWS
+   ========================================================================== */
+.step-process-card {
+  border-radius: 12px !important;
+  background-color: #f8fafc !important;
+  padding: 36px 24px !important;
+  border: 1px solid transparent !important;
+  transition: var(--transition-smooth) !important;
+}
+
+.step-process-card:hover {
+  background-color: var(--pure-white) !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.03) !important;
+}
+
+.step-icon-wrap {
+  color: var(--brand-crimson) !important;
+}
+
+.list-brand-icon {
+  color: var(--brand-crimson) !important;
+}
+
+.stat-metric-box {
+  border-radius: 12px !important;
+  background-color: #f8fafc !important;
+  padding: 30px !important;
+}
+
+.metric-number {
+  color: var(--brand-crimson) !important;
+  font-weight: 850 !important;
+  font-size: 2.25rem !important;
+}
+
+/* Premium Student Reviews Minimal Matrix */
+.wt-review-card {
+  border-radius: 12px !important; 
+  border: 1px solid #e2e8f0 !important;
+  padding: 28px !important;
+  background-color: var(--pure-white) !important;
+  transition: var(--transition-smooth) !important;
+}
+
+.wt-review-card:hover {
+  border-color: rgba(201, 33, 39, 0.15) !important;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.04) !important;
+}
+
+.card-quote-text {
+  line-height: 1.65;
+  color: #475569 !important;
+  font-style: italic;
+}
+
+/* ==========================================================================
+   7. HIGH-CONVERSION BANNER SYSTEM (CTA BLOCK)
+   ========================================================================== */
+.main-footer-cta-banner {
+  background: linear-gradient(135deg, var(--brand-crimson) 0%, var(--brand-deep) 100%) !important;
+  border-radius: 16px !important; 
+  padding: 60px 40px !important;
+  box-shadow: 0 25px 60px rgba(201, 33, 39, 0.25) !important;
+  overflow: hidden;
+}
+
+.footer-banner-btn {
+  border-radius: 8px !important;
+  font-size: 13.5px !important;
+  font-weight: 750 !important;
+  text-transform: uppercase !important;
+  color: var(--brand-crimson) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+  transition: var(--transition-fast) !important;
+  border: none !important;
+}
+
+.footer-banner-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+  background-color: #f8fafc !important;
+}
+
+.decoration-bubble-top { width: 220px; height: 220px; top: -70px; right: -70px; background: rgba(255,255,255,0.08) !important; }
+.decoration-bubble-bottom { width: 160px; height: 160px; bottom: -60px; left: -60px; background: rgba(255,255,255,0.08) !important; }
+
+/* ==========================================================================
+   8. RESPONSIVE LAYER ADAPTABILITY BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 768px) {
+  .home-wrapper { padding-top: 85px !important; }
+  .image-slider-container { height: 280px !important; }
+  .clean-indicators { display: none !important; } 
+  
+  .module-pillar-card { padding: 30px 20px !important; }
+  .main-footer-cta-banner { padding: 40px 20px !important; }
+  .main-footer-cta-banner h2 { font-size: 1.6rem !important; }
+}
+
+/* ==========================================================================
+   9. PRODUCTION-GRADE ULTRA DARK FOOTER SPECS
+   ========================================================================== */
+.wt-footer-frame {
+  background-color: #0b0f19 !important; /* Premium Midnight Palette */
+  color: var(--pure-white) !important;
+  border-top: 1px solid #1e293b !important;
+  padding: 60px 0 30px 0 !important;
+}
+
+.footer-brand-heading { font-weight: 900 !important; color: var(--pure-white); letter-spacing: 0.5px; }
+.footer-brand-pitch-text { line-height: 1.7; color: #64748b !important; font-size: 0.9rem; }
+.footer-section-title { font-weight: 700 !important; color: #94a3b8 !important; letter-spacing: 1.2px; font-size: 0.82rem; }
+
+.custom-footer-link { transition: var(--transition-fast) !important; color: #64748b !important; font-weight: 600; text-decoration: none; font-size: 0.9rem; }
+.custom-footer-link:hover { color: var(--brand-crimson) !important; padding-left: 5px; }
+
+.custom-hover-icon { transition: var(--transition-fast) !important; color: #475569 !important; }
+.custom-hover-icon:hover { color: var(--brand-crimson) !important; transform: translateY(-2px); filter: drop-shadow(0 4px 8px rgba(201,33,39,0.3)); }
+
+.footer-support-metric { color: #94a3b8 !important; font-weight: 600; font-size: 0.9rem; }
+.support-icon { color: var(--brand-crimson) !important; }
+.footer-divider-line { border-color: #1e293b !important; opacity: 0.6; }
+.footer-copyright-text { color: #334155 !important; font-weight: 600; font-size: 0.82rem; }
+
+.footer-heart-icon {
+  color: var(--brand-crimson) !important;
+  animation: heartBeating 1.4s ease-in-out infinite;
+  display: inline-block;
+}
+
+@keyframes heartBeating {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}

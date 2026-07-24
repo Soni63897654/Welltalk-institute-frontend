@@ -2,14 +2,13 @@ body {
   margin: 0;
   padding: 0;
   font-family: 'Inter', Arial, sans-serif;
-  background: #ffffff; /* मुख्य थीम के अनुसार सफ़ेद बैकग्राउंड */
+  background: #ffffff; 
 }
 
 * {
   box-sizing: border-box;
 }
 
-/* नेवबार - Red & White थीम के अनुसार सफ़ेद बैकग्राउंड और लाइट बॉर्डर */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -19,9 +18,9 @@ body {
   border-bottom: 1px solid #dc354515;
 }
 
-/* लोगो टेक्स्ट */
+
 .logo {
-  color: #dc3545; /* रेड लोगो */
+  color: #dc3545; 
   font-size: 24px;
   font-weight: bold;
 }
@@ -43,7 +42,7 @@ body {
   color: #dc3545;
 }
 
-/* हीरो सेक्शन */
+
 .hero-section {
   height: 500px;
   background: #ffffff;
@@ -87,7 +86,7 @@ body {
   opacity: 0.9;
 }
 
-/* नेविगेशन लिंक आइटम्स */
+
 .nav-link-item {
   color: #495057;
   font-weight: 500;
@@ -102,7 +101,7 @@ body {
   color: #dc3545 !important;
 }
 
-/* एक्टिव लिंक के नीचे सुंदर लाइन इफ़ेक्ट */
+
 .nav-link-item.active-nav-link::after {
   content: '';
   position: absolute;
@@ -114,14 +113,14 @@ body {
   border-radius: 2px;
 }
 
-/* ड्रॉपडाउन आइटम होवर - लाइट रेड बैकग्राउंड */
+
 .dropdown-item:hover {
-  background-color: #dc354510 !important; /* पर्पल हटाकर लाइट रेड किया */
+  background-color: #dc354510 !important;
   color: #dc3545 !important;
 }
 
-/* कोर्सेज बटन होवर - सॉलिड रेड बैकग्राउंड */
+
 .courses-btn:hover {
   background-color: #dc3545 !important;
-  color: #ffffff !important; /* #white सिंटैक्स एरर को फिक्स किया */
+  color: #ffffff !important; 
 }

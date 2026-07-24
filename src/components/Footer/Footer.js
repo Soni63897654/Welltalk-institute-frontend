@@ -1,30 +1,31 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
+import "../../styles/Home.css";
 
 function Footer() {
   return (
-    <footer className="bg-dark text-white pt-5 pb-4 mt-auto border-top border-secondary" style={{ fontFamily: "'Inter', sans-serif" }}>
+    <footer className="wt-footer-frame pt-5 pb-4 mt-auto">
       <div className="container">
         <div className="row g-4">
           
           {/* Column 1: Brand Pitch */}
           <div className="col-lg-4 col-md-6">
-            <h4 className="fw-extrabold mb-3" style={{ color: "#ffffff", fontWeight: "800" }}>WellTalk.</h4>
-            <p className="text-white-50 small" style={{ lineHeight: "1.6" }}>
+            <h4 className="footer-brand-heading mb-3">WellTalk.</h4>
+            <p className="footer-brand-pitch-text small">
               Empowering professionals and students with real live 1-on-1 English speaking practice sessions. Erase your stage fear forever.
             </p>
-            <div className="d-flex gap-3 fs-5 mt-3 text-muted">
-              <i className="fa-brands fa-facebook cursor-pointer custom-hover-icon"></i>
-              <i className="fa-brands fa-instagram cursor-pointer custom-hover-icon"></i>
-              <i className="fa-brands fa-linkedin cursor-pointer custom-hover-icon"></i>
-              <i className="fa-brands fa-youtube cursor-pointer custom-hover-icon"></i>
+            <div className="d-flex gap-3 fs-5 mt-3 footer-social-row">
+              <i className="fa-brands fa-facebook custom-hover-icon"></i>
+              <i className="fa-brands fa-instagram custom-hover-icon"></i>
+              <i className="fa-brands fa-linkedin custom-hover-icon"></i>
+              <i className="fa-brands fa-youtube custom-hover-icon"></i>
             </div>
           </div>
 
           {/* Column 2: Quick Links */}
           <div className="col-lg-2 col-md-6">
-            <h6 className="fw-bold text-uppercase small tracking-wider mb-3 text-white-50">Explore</h6>
+            <h6 className="footer-section-title text-uppercase small tracking-wider mb-3">Explore</h6>
             <ul className="list-unstyled d-flex flex-column gap-2 small">
               <li><Link to="/" className="text-decoration-none custom-footer-link">Home Dashboard</Link></li>
               <li><Link to="/courses" className="text-decoration-none custom-footer-link">English Batches</Link></li>
@@ -35,7 +36,7 @@ function Footer() {
 
           {/* Column 3: Management */}
           <div className="col-lg-2 col-md-6">
-            <h6 className="fw-bold text-uppercase small tracking-wider mb-3 text-white-50">Management</h6>
+            <h6 className="footer-section-title text-uppercase small tracking-wider mb-3">Management</h6>
             <ul className="list-unstyled d-flex flex-column gap-2 small">
               <li><Link to="/profile" className="text-decoration-none custom-footer-link">User Profile</Link></li>
               <li><Link to="/add" className="text-decoration-none custom-footer-link">Add Program</Link></li>
@@ -46,34 +47,26 @@ function Footer() {
 
           {/* Column 4: Contact Core Metrics */}
           <div className="col-lg-4 col-md-6">
-            <h6 className="fw-bold text-uppercase small tracking-wider mb-3 text-white-50">Support Desk</h6>
-            <p className="small text-secondary mb-2"><i className="fa-solid fa-location-dot me-2"></i> Tech Park, Sector 62, Noida, UP</p>
-            <p className="small text-secondary mb-2"><i className="fa-solid fa-phone me-2"></i> +91 98765 43210</p>
-            <p className="small text-secondary mb-0"><i className="fa-solid fa-envelope me-2"></i> support@welltalk.com</p>
+            <h6 className="footer-section-title text-uppercase small tracking-wider mb-3">Support Desk</h6>
+            <p className="small footer-support-metric mb-2"><i className="fa-solid fa-location-dot me-2 support-icon"></i> Tech Park, Sector 62, Noida, UP</p>
+            <p className="small footer-support-metric mb-2"><i className="fa-solid fa-phone me-2 support-icon"></i> +91 98765 43210</p>
+            <p className="small footer-support-metric mb-0"><i className="fa-solid fa-envelope me-2 support-icon"></i> support@welltalk.com</p>
           </div>
 
         </div>
 
-        <hr className="my-4 border-secondary opacity-25" />
+        <hr className="my-4 footer-divider-line" />
 
         {/* Copyright Row */}
-        <div className="row small text-secondary">
+        <div className="row small footer-copyright-text">
           <div className="col-md-6 text-center text-md-start">
             &copy; 2026 WellTalk Systems Private Limited. All Rights Reserved.
           </div>
           <div className="col-md-6 text-center text-md-end mt-2 mt-md-0">
-            Made with <i className="fa-solid fa-heart text-danger mx-1"></i> for Fluency.
+            Made with <i className="fa-solid fa-heart footer-heart-icon mx-1"></i> for Fluency.
           </div>
         </div>
       </div>
-
-      {/* Scoped Local CSS */}
-      <style>{`
-        .custom-footer-link { transition: color 0.2s ease; color: #a0a0a0 !important; }
-        .custom-footer-link:hover { color: #5551E8 !important; }
-        .custom-hover-icon { transition: color 0.2s ease; cursor: pointer; }
-        .custom-hover-icon:hover { color: #5551E8 !important; }
-      `}</style>
     </footer>
   );
 }
